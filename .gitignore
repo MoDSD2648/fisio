@@ -1,0 +1,4 @@
+# Local exports, backups and patient workbooks must never be versioned.
+*.xlsx
+*.xls
+*.zip
